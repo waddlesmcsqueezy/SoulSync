@@ -23,6 +23,7 @@ import {
   MetadataCacheCard,
 } from './launcher-cards';
 import { MaintenanceHero } from './maintenance-hero';
+import { ReleaseRepairCard } from './release-repair-card';
 import { DbUpdaterCard, DuplicateCleanerCard, ReconcileIdsCard } from './scanning-cards';
 import { BackupManagerCard, MediaScanCard, MetadataUpdaterCard } from './server-cards';
 import { TagFillsCard } from './tag-fills-card';
@@ -248,6 +249,13 @@ function MusicToolSections({ isAdmin }: { isAdmin: boolean }) {
         <DuplicateCleanerCard />
         <MediaScanCard />
         <FileLocationsCard />
+      </ToolsSection>
+
+      <ToolsSection
+        title="Release Repair"
+        blurb="Move a song into the release track slot where it belongs."
+      >
+        <ReleaseRepairCard />
       </ToolsSection>
 
       <ToolsSection

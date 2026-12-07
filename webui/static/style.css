@@ -71917,6 +71917,57 @@ body.src-modal-open { overflow: hidden; }
 }
 #tools-page .tool-card-controls select option { background: var(--bg-raised); color: var(--text-1); }
 
+/* Manual release repair: choices stay visible while the move is reviewed. */
+#tools-page #release-repair-card { grid-column: 1 / -1; }
+#tools-page .release-repair-workflow { display: flex; flex-direction: column; gap: 9px; min-width: 0; }
+#tools-page .release-repair-workflow > label,
+#tools-page .release-repair-label { font-size: 13px; font-weight: 600; color: var(--text-2); }
+#tools-page .release-repair-search { display: flex; gap: 8px; min-width: 0; }
+#tools-page .release-repair-search input {
+    flex: 1 1 240px;
+    min-width: 0;
+    height: 36px;
+    padding: 0 12px;
+    border: 1px solid var(--elev-a16);
+    border-radius: var(--radius-control);
+    background: var(--elev-a06);
+    color: var(--text-1);
+    font: inherit;
+    font-size: 13px;
+}
+#tools-page .release-repair-search input:focus { outline: 2px solid rgba(var(--accent-rgb), 0.5); outline-offset: 1px; }
+#tools-page .release-repair-workflow button {
+    min-height: 34px;
+    padding: 6px 12px;
+    border: 0;
+    border-radius: var(--radius-control);
+    background: var(--elev-a10);
+    color: var(--text-1);
+    font: inherit;
+    font-size: 13px;
+    text-align: left;
+    cursor: pointer;
+}
+#tools-page .release-repair-workflow button:hover:not(:disabled) { background: var(--elev-a16); }
+#tools-page .release-repair-workflow button:disabled { opacity: 0.5; cursor: default; }
+#tools-page .release-repair-results { display: flex; flex-direction: column; gap: 5px; max-height: 250px; overflow: auto; }
+#tools-page .release-repair-results button { display: flex; flex-direction: column; gap: 2px; background: var(--elev-a05); }
+#tools-page .release-repair-results button[aria-pressed="true"] { outline: 1px solid rgba(var(--accent-rgb), 0.7); background: rgba(var(--accent-rgb), 0.1); }
+#tools-page .release-repair-results button span,
+#tools-page .release-repair-results button small { color: var(--text-3); overflow-wrap: anywhere; }
+#tools-page .release-repair-results button small { font-size: 11px; }
+#tools-page .release-repair-selection,
+#tools-page .release-repair-preview { display: flex; flex-direction: column; gap: 5px; padding: 10px 12px; border-radius: var(--radius-control); background: var(--elev-a05); font-size: 13px; }
+#tools-page .release-repair-selection span,
+#tools-page .release-repair-preview > span { color: var(--text-2); }
+#tools-page .release-repair-path { overflow-wrap: anywhere; }
+#tools-page .release-repair-preview details { color: var(--text-2); }
+#tools-page .release-repair-preview ul { margin: 6px 0 0; padding-left: 20px; overflow-wrap: anywhere; }
+#tools-page .release-repair-primary { align-self: flex-start; font-weight: 600 !important; background: rgba(var(--accent-rgb), 0.2) !important; }
+#tools-page .release-repair-note { color: var(--text-3); font-size: 12px; line-height: 1.45; }
+#tools-page .release-repair-note button { margin-left: 8px; }
+#tools-page .release-repair-error { color: var(--danger-light); font-size: 13px; }
+
 /* the tool a section leads with: one band across the page, what it is on the
    left and its numbers on the right */
 #tools-page .tool-card--feature {
